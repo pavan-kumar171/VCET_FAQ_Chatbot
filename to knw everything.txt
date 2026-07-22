@@ -1,0 +1,142 @@
+import os
+import json
+import torch
+
+project_dir = '/content/drive/MyDrive/adversarial_project'
+
+print("="*70)
+print("📊 PROJECT ANALYSIS - EXTRACTING ALL INFORMATION")
+print("="*70)
+
+# ============================================
+# 1. CHECK ALL FILES
+# ============================================
+print("\n📂 FILES IN YOUR PROJECT:")
+print("-"*70)
+
+def list_files_recursive(directory, indent=0):
+    for item in sorted(os.listdir(directory)):
+        item_path = os.path.join(directory, item)
+        if os.path.isdir(item_path):
+            print("  " * indent + f"📁 {item}/")
+            list_files_recursive(item_path, indent + 1)
+        else:
+            size = os.path.getsize(item_path)
+            size_mb = size / (1024 * 1024)
+            print("  " * indent + f"📄 {item} ({size_mb:.2f} MB)")
+
+list_files_recursive(project_dir)
+
+# ============================================
+# 2. ANALYZE ALL 3 MODELS
+# ============================================
+print("\n" + "="*70)
+print("🤖 MODEL INFORMATION:")
+print("-"*70)
+
+models_dir = f'{project_dir}/models'
+model_files = [f for f in os.listdir(models_dir) if f.endswith('.pth')]
+
+for model_file in sorted(model_files):
+    model_path = os.path.join(models_dir, model_file)
+    print(f"\n📦 {model_file}")
+    
+    try:
+        checkpoint = torch.load(model_path, map_location='cpu')
+        
+        # Print all available keys
+        print(f"   Keys in checkpoint: {list(checkpoint.keys())}")
+        
+        # Try to extract common information
+        if 'test_accuracy' in checkpoint:
+            print(f"   ✅ Test Accuracy: {checkpoint['test_accuracy']:.2f}%")
+        
+        if 'class_names' in checkpoint:
+            print(f"   📋 Classes: {checkpoint['class_names']}")
+            print(f"   📊 Number of classes: {len(checkpoint['class_names'])}")
+        
+        if 'model_state_dict' in checkpoint:
+            # Count parameters
+            state_dict = checkpoint['model_state_dict']
+            total_params = sum(p.numel() for p in state_dict.values() if len(p.shape) > 0)
+            print(f"   🔢 Total parameters: {total_params:,}")
+        
+        # Check for any other metadata
+        for key in checkpoint.keys():
+            if key not in ['model_state_dict', 'test_accuracy', 'class_names']:
+                print(f"   ℹ️  {key}: {checkpoint[key]}")
+                
+    except Exception as e:
+        print(f"   ❌ Error loading: {e}")
+
+# ============================================
+# 3. ANALYZE ATTACK RESULTS
+# ============================================
+print("\n" + "="*70)
+print("⚔️  ATTACK RESULTS:")
+print("-"*70)
+
+results_dir = f'{project_dir}/results'
+
+# Check for FGSM results
+fgsm_summary = f'{results_dir}/fgsm_attack_summary.txt'
+if os.path.exists(fgsm_summary):
+    print("\n📄 FGSM ATTACK SUMMARY:")
+    with open(fgsm_summary, 'r') as f:
+        print(f.read())
+
+# Check for PGD results (JSON if exists)
+pgd_json = f'{results_dir}/pgd_results.json'
+if os.path.exists(pgd_json):
+    print("\n📄 PGD ATTACK RESULTS:")
+    with open(pgd_json, 'r') as f:
+        pgd_data = json.load(f)
+        print(json.dumps(pgd_data, indent=2))
+
+# Check for any other text files
+for file in os.listdir(results_dir):
+    if file.endswith('.txt') and 'summary' in file.lower():
+        print(f"\n📄 {file}:")
+        file_path = os.path.join(results_dir, file)
+        with open(file_path, 'r') as f:
+            content = f.read()
+            # Print first 1000 characters
+            if len(content) > 1000:
+                print(content[:1000] + "\n... (truncated)")
+            else:
+                print(content)
+
+# ============================================
+# 4. CHECK FOR TRAINING LOGS
+# ============================================
+print("\n" + "="*70)
+print("📈 CHECKING FOR ANY TRAINING LOGS:")
+print("-"*70)
+
+# Look for any .log or .txt files that might contain training info
+for root, dirs, files in os.walk(project_dir):
+    for file in files:
+        if 'train' in file.lower() or 'log' in file.lower():
+            file_path = os.path.join(root, file)
+            print(f"\n📄 Found: {file_path}")
+            try:
+                with open(file_path, 'r') as f:
+                    content = f.read()
+                    if len(content) > 500:
+                        print(content[:500] + "\n... (truncated)")
+                    else:
+                        print(content)
+            except:
+                print("   (Binary file or unable to read)")
+
+# ============================================
+# 5. SUMMARY
+# ============================================
+print("\n" + "="*70)
+print("📊 QUICK SUMMARY:")
+print("="*70)
+print(f"Total models trained: {len(model_files)}")
+print(f"Models: {', '.join(model_files)}")
+print(f"Results files: {len([f for f in os.listdir(results_dir)])}")
+
+print("\n✅ ANALYSIS COMPLETE!")

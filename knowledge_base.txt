@@ -1,0 +1,340 @@
+VIVEKANANDA COLLEGE OF ENGINEERING AND TECHNOLOGY (VCET), PUTTUR
+
+====================
+ABOUT THE COLLEGE
+====================
+
+Official Name: Vivekananda College of Engineering and Technology
+Location: Nehru Nagar, Puttur - 574 203, D.K. District, Karnataka, India
+Established: 1997
+Affiliated to: Visvesvaraya Technological University (VTU), Belagavi
+Approved by: AICTE (All India Council for Technical Education)
+Accreditation: NAAC 'A' Grade, NBA Accredited Programs
+
+Vision: To be a center of excellence in technical education, producing competent engineers and technologists to meet global challenges.
+
+Mission: To impart quality technical education through innovative teaching-learning processes, promote research and development activities, develop entrepreneurial skills and ethical values among students.
+
+====================
+DEPARTMENTS & PROGRAMS
+====================
+
+UNDERGRADUATE PROGRAMS (B.E.):
+
+1. COMPUTER SCIENCE AND ENGINEERING (CSE) - 60 students, NBA Accredited
+2. INFORMATION SCIENCE AND ENGINEERING (ISE) - 60 students, NBA Accredited
+3. ELECTRONICS AND COMMUNICATION ENGINEERING (ECE) - 60 students, NBA Accredited
+4. MECHANICAL ENGINEERING (ME) - 60 students, NBA Accredited
+5. CIVIL ENGINEERING (CE) - 60 students, NBA Accredited
+6. ARTIFICIAL INTELLIGENCE AND DATA SCIENCE (AI&DS) - 60 students (Started 2021)
+
+All programs are 4 years (8 semesters) long.
+
+POSTGRADUATE PROGRAMS (M.Tech):
+- Computer Science and Engineering
+- VLSI Design and Embedded Systems
+- Structural Engineering
+
+MBA PROGRAM: Master of Business Administration, 60 students, 2 years
+
+====================
+CSE SYLLABUS - KEY SUBJECTS
+====================
+
+SEMESTER 3:
+- Data Structures: Arrays, Linked Lists, Trees, Graphs, Sorting, Searching
+- Digital Design and Computer Organization: Boolean Algebra, Circuits, CPU Architecture
+- Object-Oriented Programming with Java: Classes, OOP Concepts, Exception Handling
+- Discrete Mathematics: Set Theory, Graph Theory, Combinatorics
+
+SEMESTER 4:
+- Analysis and Design of Algorithms: Complexity, Divide and Conquer, Dynamic Programming, NP-Completeness
+- Operating Systems: Processes, CPU Scheduling, Memory Management, Deadlock, File Systems
+- Database Management Systems (DBMS): ER Model, SQL, Normalization, Transactions, Concurrency Control
+- Microcontroller and Embedded Systems: 8051 Microcontroller, Embedded C Programming
+
+SEMESTER 5:
+- Computer Networks: OSI Model, TCP/IP, Routing, Network Security
+- Software Engineering: SDLC Models, Requirements Engineering, UML Design, Testing
+- Theory of Computation: Finite Automata, Regular Expressions, Turing Machines
+- Web Technologies: HTML, CSS, JavaScript, PHP, RESTful Services
+
+SEMESTER 6:
+- Machine Learning: Supervised Learning, Classification, Clustering, Neural Networks
+- Compiler Design: Lexical Analysis, Parsing, Code Generation
+- Computer Graphics: 2D/3D Graphics, Transformations, Projections
+- Cryptography and Network Security: Encryption, Digital Signatures, SSL/TLS
+
+SEMESTER 7:
+- Artificial Intelligence
+- Big Data Analytics
+- Mobile Application Development
+
+SEMESTER 8:
+- Professional Electives
+- Major Project (10 credits)
+- Internship (4 credits)
+
+====================
+FACILITIES
+====================
+
+CAMPUS: 30 acres, well-ventilated classrooms with LCD projectors, seminar halls, main auditorium (500 capacity)
+
+LABORATORIES:
+- Programming Lab (C, C++, Java, Python)
+- Data Structures Lab
+- DBMS Lab (Oracle, MySQL, PostgreSQL)
+- Computer Networks Lab (Packet Tracer, Wireshark)
+- Web Technology Lab
+- Machine Learning Lab (Python, TensorFlow, Keras)
+- Electronics Lab, Microprocessor Lab, CAD Lab
+
+LIBRARY: 25,000+ books, digital library, e-journals, NPTEL access, IEEE Digital Library, reading rooms
+
+HOSTEL: Separate hostels for boys (200) and girls (200) with attached bathrooms, mess, recreation room, Wi-Fi, laundry
+
+SPORTS: Football ground, cricket ground, volleyball, basketball, badminton courts, gymnasium, table tennis, chess, carrom
+
+OTHER: Cafeteria, medical room, transport facility (6+ routes), 24/7 WiFi, solar power plant, ATM on campus
+
+====================
+ADMISSION PROCESS
+====================
+
+ELIGIBILITY:
+- 10+2 or PUC pass with Physics, Mathematics, Chemistry (or Computer Science/Electronics)
+- Minimum 45% aggregate (40% for SC/ST)
+
+ENTRANCE EXAMS ACCEPTED:
+- Karnataka CET (KCET) - Most seats filled through this
+- COMEDK UGET - For management quota
+- JEE Main - Also accepted
+
+APPLICATION PROCESS:
+1. Online registration on KEA portal (kea.kar.nic.in)
+2. Fill application form and upload documents
+3. Pay application fee
+4. Attend counseling (July-August)
+5. Seat allotment and admission
+
+IMPORTANT DATES:
+- Application Start: May
+- KCET Exam: June
+- Counseling: July-August
+- Classes Begin: August
+
+====================
+FEES STRUCTURE (Per Year)
+====================
+
+B.E. PROGRAMS:
+- Government Quota (KCET): ₹50,000
+- CET/COMEDK Quota: ₹1,20,000
+- Management Quota: ₹1,95,000
+
+M.Tech PROGRAMS:
+- Government Seats: ₹25,000
+- Management Seats: ₹80,000
+
+MBA PROGRAM: ₹70,000
+
+HOSTEL FEES (Optional):
+- Hostel: ₹60,000/year
+- Mess: ₹40,000/year
+- Total: ₹1,00,000/year
+
+Note: Fees are subject to change. Check official website for current rates.
+
+====================
+PLACEMENTS & TRAINING
+====================
+
+PLACEMENT STATISTICS (2023-24):
+- Companies Visited: 85+
+- Students Placed: 320+
+- Placement Rate: 85%
+- Highest Package: ₹32 LPA
+- Average Package: ₹5.5 LPA
+- Median Package: ₹4.8 LPA
+
+CSE/ISE DEPARTMENT SPECIFICALLY:
+- Placement Rate: 95%
+- Average Package: ₹6.5 LPA
+- Highest Package: ₹32 LPA
+
+TOP RECRUITING COMPANIES:
+
+Product Companies:
+- Microsoft (₹28-32 LPA)
+- Amazon (₹18-22 LPA)
+- Google (₹25-30 LPA)
+- Oracle (₹12-15 LPA)
+- SAP Labs (₹10-12 LPA)
+
+IT Service Companies:
+- Infosys (₹4.5-6.5 LPA)
+- TCS (₹3.6-7 LPA)
+- Wipro (₹3.5-6 LPA)
+- Tech Mahindra (₹3.5-5.5 LPA)
+- Accenture (₹4.5-6.5 LPA)
+- Cognizant (₹4-6 LPA)
+- Capgemini (₹4-6 LPA)
+
+Core Engineering Companies:
+- Bosch (₹4.5-7 LPA)
+- Volvo (₹5-7 LPA)
+- Toyota (₹4-6 LPA)
+
+Startups: Razorpay, Freshworks, Zoho, Flipkart, PayTM
+
+TRAINING PROVIDED:
+- Technical training (Programming, Data Structures, Algorithms, Databases, Web)
+- Aptitude training (Quantitative, Logical Reasoning, Verbal)
+- Soft skills (Communication, Presentation, Interview, Resume building)
+- Regular mock tests and GD practice
+
+INTERNSHIPS:
+- Summer internships after 3rd year
+- Duration: 6-8 weeks
+- Stipend: ₹5,000-₹25,000/month
+- 80%+ students get internships
+
+====================
+EXAMINATION & GRADING
+====================
+
+INTERNAL ASSESSMENT (CIE): 50 Marks
+- Test 1: 20 marks
+- Test 2: 20 marks
+- Test 3: 20 marks
+- Assignments/Quizzes: 10 marks
+- Best 2 tests + assignments = 50 marks
+
+SEMESTER END EXAMINATION (SEE): 50 Marks
+- Duration: 3 hours
+- Passing: 40% in SEE and 40% overall
+
+GRADING:
+- S (90-100): 10 points - Outstanding
+- A (80-89): 9 points - Excellent
+- B (70-79): 8 points - Very Good
+- C (60-69): 7 points - Good
+- D (50-59): 6 points - Above Average
+- E (45-49): 5 points - Average
+- F (Below 45): 0 points - Fail
+
+CGPA = Sum of (Grade Points × Credits) / Total Credits
+
+ATTENDANCE: Minimum 85% mandatory
+
+====================
+SCHOLARSHIPS & FINANCIAL AID
+====================
+
+GOVERNMENT SCHOLARSHIPS:
+- SC/ST Post-Matric Scholarship: Up to ₹50,000/year
+- OBC Scholarship: Up to ₹30,000/year
+- Minority Scholarship: Up to ₹40,000/year
+- E-Pass Scholarship: For SC/ST students with maintenance allowance
+
+MERIT SCHOLARSHIPS:
+- VTU Top 10 Rank Holders: ₹20,000/year
+- KCET Below 1000 Rank: ₹25,000
+- KCET Below 5000 Rank: ₹15,000
+- Institution Merit: Semester toppers get ₹5,000
+
+SPORTS & SPECIAL:
+- Sports Quota: Full fee waiver (national level), 50% (state level), 25% (district level)
+- Defense Personnel Children: 25% fee concession
+- EWS (Income <₹1 lakh): Up to 50% fee concession
+
+EDUCATION LOANS:
+- Tie-up with Canara Bank, SBI, Syndicate Bank
+- Loan up to ₹10 lakhs
+- Interest: 8-10% per annum
+- Fee payment in 2 installments (interest-free)
+
+====================
+CONTACT INFORMATION
+====================
+
+ADDRESS:
+Vivekananda College of Engineering and Technology
+Nehru Nagar, Puttur - 574 203
+D.K. District, Karnataka, India
+
+PHONE NUMBERS:
+- Main Office: 08251-236775, 236776
+- Principal: 08251-236777
+- Admissions: 08251-236778
+- Placements: 08251-236779
+
+EMAIL ADDRESSES:
+- General: info@vcetputtur.ac.in
+- Admissions: admissions@vcetputtur.ac.in
+- Placements: placements@vcetputtur.ac.in
+
+WEBSITE: www.vcetputtur.ac.in
+
+SOCIAL MEDIA:
+- Facebook: facebook.com/VCETPuttur
+- Instagram: @vcetputtur
+- LinkedIn: Vivekananda College of Engineering and Technology
+
+OFFICE HOURS: Monday to Friday 9:00 AM - 5:00 PM, Saturday 9:00 AM - 1:00 PM
+
+====================
+HOW TO REACH
+====================
+
+BY ROAD:
+- From Mangalore: 52 km, 1.5 hours (frequent KSRTC buses)
+- From Bangalore: 280 km, 5-6 hours
+- From Mysore: 180 km, 4 hours
+
+BY TRAIN:
+- Nearest Station: Puttur Railway Station (2 km away)
+- Major Station: Mangalore Central (50 km away)
+
+BY AIR:
+- Nearest Airport: Mangalore International Airport (60 km)
+- From airport: Take bus/taxi to Puttur
+
+LOCAL TRANSPORT:
+- Auto-rickshaws available
+- College buses on 6+ routes
+
+====================
+FREQUENTLY ASKED QUESTIONS
+====================
+
+Q: Is VCET AICTE approved?
+A: Yes, VCET is AICTE approved, VTU affiliated, and NAAC 'A' Grade accredited.
+
+Q: What is the placement rate?
+A: Overall 85%, CSE/ISE 95%. Average package ₹5.5 LPA, highest ₹32 LPA.
+
+Q: Does VCET have hostel?
+A: Yes, separate hostels for boys (200) and girls (200) with all amenities.
+
+Q: What programming languages are taught?
+A: C, C++, Java, Python, JavaScript, SQL, and others depending on electives.
+
+Q: Are there scholarship opportunities?
+A: Yes, government scholarships (SC/ST/OBC), merit scholarships, and sports scholarships available.
+
+Q: How many companies visit for placements?
+A: 85+ companies visit annually including Microsoft, Amazon, Google, Infosys, TCS, Wipro.
+
+Q: What is the hostel fee?
+A: Hostel ₹60,000 + Mess ₹40,000 = ₹1,00,000/year (optional).
+
+Q: Can I get admission through management quota?
+A: Yes, 25% seats are under management quota. Contact admissions office.
+
+Q: What is the college vision?
+A: To be a center of excellence in technical education, producing competent engineers.
+
+Q: How to contact the college?
+A: Phone: 08251-236775, Email: info@vcetputtur.ac.in, Website: www.vcetputtur.ac.in

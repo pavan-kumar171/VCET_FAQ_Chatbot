@@ -1,0 +1,91 @@
+┌─────────────────────────────────────────────────────────────┐
+│                  ADVERSARIAL ATTACK FRAMEWORK               │
+│                                                             │
+│  ┌──────────────┐      ┌──────────────┐    ┌────────────┐  │
+│  │  INPUT DATA  │      │   BASELINE   │    │  ATTACKS   │  │
+│  │              │      │    MODELS    │    │            │  │
+│  │ • CIFAR-10   │─────▶│              │───▶│ • FGSM     │  │
+│  │   10 classes │      │  ResNet-18   │    │ • PGD      │  │
+│  │              │      │  (×3 models) │    │ • DeepFool │  │
+│  │ • Medical    │─────▶│              │───▶│            │  │
+│  │   2 classes  │      │  Transfer    │    │            │  │
+│  │              │      │  Learning    │    │            │  │
+│  │ • Plant      │─────▶│  from        │───▶│            │  │
+│  │   5 classes  │      │  ImageNet    │    │            │  │
+│  └──────────────┘      └──────────────┘    └─────┬──────┘  │
+│                                                   │         │
+│                                                   ▼         │
+│                        ┌──────────────────────────────────┐ │
+│                        │         EVALUATION               │ │
+│                        │  • Clean Accuracy                │ │
+│                        │  • Adversarial Accuracy          │ │
+│                        │  • Attack Success Rate (ASR)     │ │
+│                        │  • Cross-Domain Analysis         │ │
+│                        │  • Visualizations & Reports      │ │
+│                        └──────────────────────────────────┘ │
+└─────────────────────────────────────────────────────────────┘
+
+
+Attack 1: FGSM (Fast Gradient Sign Method)
+x_adv = x + ε · sign(∇ₓ J(θ, x, y))
+
+Where:
+• x       = Original clean image
+• x_adv   = Adversarial (attacked) image
+• ε       = Epsilon = perturbation budget
+             (we used ε = 0.03)
+• sign()  = Sign function
+             returns +1 or -1
+• ∇ₓ J   = Gradient of loss
+             with respect to input
+• θ       = Model parameters (weights)
+• y       = True label (correct class)
+• J       = Loss function (CrossEntropy)
+
+
+Attack 2: PGD (Projected Gradient Descent)
+x_adv^(t+1) = Π_ε [ x_adv^(t) + α · sign(∇ₓ J(θ, x_adv^(t), y)) ]
+Where:
+• x_adv^(t)  = Adversarial image
+                at iteration t
+• α          = Step size per iteration
+               α = ε/10 = 0.003
+• Π_ε        = Projection operator
+               clips to ε-ball
+• t          = Iteration (0 to 40)
+
+Projection Formula:
+Π_ε(x') = clip(x', x-ε, x+ε)
+
+Parameters Used:
+• ε = 0.03 (perturbation budget)
+• α = 0.003 (step size)
+• Iterations = 40
+
+
+
+Attack 3: DeepFool (Minimal Perturbation Attack)
+
+r* = ( |f_k(x) - f_i(x)| / ||w_k||₂² ) · w_k
+
+where: w_k = ∇f_k(x) - ∇f_i(x)
+
+Where:
+• r*      = Minimal perturbation
+• f_k(x)  = Model score for class k
+• f_i(x)  = Model score for
+             current predicted class i
+• ||·||₂  = L2 norm (Euclidean distance)
+• w_k     = Gradient difference between
+             class k and current class
+• ∇f_k(x) = Gradient of class k score
+
+Objective:
+Minimize: ||r||₂
+Subject to: f(x+r) ≠ f(x)
+
+Find SMALLEST change that
+crosses the decision boundary!
+
+
+

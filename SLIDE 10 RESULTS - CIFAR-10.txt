@@ -1,0 +1,254 @@
+SLIDE 10: RESULTS - CIFAR-10
+TITLE:
+
+text
+
+Results: CIFAR-10 Object Classification
+LEFT SIDE - TABLE:
+
+text
+
+┌──────────┬───────────┬──────────────┬────────┐
+│ Attack   │ Clean Acc │ Adv Accuracy │  ASR   │
+├──────────┼───────────┼──────────────┼────────┤
+│ Baseline │  89.83%   │      -       │   -    │
+│ FGSM     │  89.83%   │   34.39%     │ 61.7%  │
+│ PGD      │  89.83%   │    3.51%     │ 96.1%  │
+│ DeepFool │  89.83%   │    1.30%     │ 98.7%  │
+└──────────┴───────────┴──────────────┴────────┘
+
+ASR = Attack Success Rate
+(Higher = More Effective Attack)
+LEFT SIDE - KEY POINTS:
+
+text
+
+Key Observations:
+• PGD: 89.83% → 3.51% (86% drop!)
+• DeepFool: Highest ASR at 98.7%
+• Even small ε=0.01 causes 68% drop
+• All attacks highly effective
+RIGHT SIDE - IMAGES:
+
+text
+
+→ Insert: attack_comparison_all.png
+   (From Google Drive: results/cifar10/attack_comparison_all.png)
+SLIDE 11: RESULTS - MEDICAL & PLANT
+TITLE:
+
+text
+
+Results: Medical & Plant Disease Models
+LEFT BOX - MEDICAL:
+
+text
+
+🏥 Medical (Pneumonia Detection)
+Baseline Accuracy: 99.33%
+
+┌──────────┬──────────────┬────────┐
+│ Attack   │ Adv Accuracy │  ASR   │
+├──────────┼──────────────┼────────┤
+│ FGSM     │   46.31%     │ 12.69% │
+│ PGD      │   42.47%     │ 19.94% │
+│ DeepFool │    0.60%     │ 98.84% │
+└──────────┴──────────────┴────────┘
+
+⚠️ Key Finding:
+99% accurate model → Still 98.84% ASR!
+High accuracy ≠ Robustness!
+RIGHT BOX - PLANT:
+
+text
+
+🌿 Plant Disease Detection
+Baseline Accuracy: 93.87%
+
+┌──────────┬──────────────┬────────┐
+│ Attack   │ Adv Accuracy │  ASR   │
+├──────────┼──────────────┼────────┤
+│ FGSM     │    XX.XX%    │ 83.6%  │
+│ PGD      │    XX.XX%    │ 83.6%  │
+│ DeepFool │    XX.XX%    │ 88.9%  │
+└──────────┴──────────────┴────────┘
+
+⚠️ Key Finding:
+All attacks achieve >83% ASR!
+Plant model highly vulnerable!
+IMAGES TO INSERT:
+
+text
+
+→ Insert: results/medical/all_attacks_visualization.png (LEFT)
+→ Insert: results/plant/all_attacks_visualization.png (RIGHT)
+SLIDE 12: CROSS-DOMAIN ANALYSIS
+TITLE:
+
+text
+
+Cross-Domain Vulnerability Analysis (3×3 Matrix)
+TOP TABLE:
+
+text
+
+┌─────────────┬─────────┬────────┬────────┬──────────┐
+│ Model       │  Clean  │  FGSM  │  PGD   │ DeepFool │
+│             │   Acc   │  ASR   │  ASR   │   ASR    │
+├─────────────┼─────────┼────────┼────────┼──────────┤
+│ CIFAR-10    │ 89.83%  │ 61.7%  │ 96.1%  │  98.7%   │
+├─────────────┼─────────┼────────┼────────┼──────────┤
+│ Medical     │ 99.33%  │ 12.69% │ 19.94% │  98.84%  │
+├─────────────┼─────────┼────────┼────────┼──────────┤
+│ Plant       │ 93.87%  │ 83.6%  │ 83.6%  │  88.9%   │
+└─────────────┴─────────┴────────┴────────┴──────────┘
+IMAGES TO INSERT (MOST IMPORTANT SLIDE!):
+
+text
+
+→ Insert: attack_effectiveness_heatmap.png
+   (From: results/cross_domain/attack_effectiveness_heatmap.png)
+   Place on LEFT side
+
+→ Insert: comprehensive_comparison_matrix.png
+   (From: results/cross_domain/comprehensive_comparison_matrix.png)
+   Place on RIGHT side
+SLIDE 13: KEY FINDINGS
+TITLE:
+
+text
+
+Key Findings & Analysis
+CONTENT (5 boxes, each with different color):
+
+Box 1 (Red):
+
+text
+
+🔑 FINDING 1: Universal Vulnerability
+All 3 models across all 3 domains
+are vulnerable to adversarial attacks.
+No model achieved complete robustness!
+Box 2 (Orange):
+
+text
+
+🔑 FINDING 2: Attack Strength Ranking
+DeepFool > PGD > FGSM
+
+Average ASR across all domains:
+• DeepFool: 95.5% (STRONGEST)
+• PGD:      66.5%
+• FGSM:     52.7%
+Box 3 (Yellow):
+
+text
+
+🔑 FINDING 3: The Accuracy Paradox
+Medical model: 99.33% clean accuracy
+STILL vulnerable to DeepFool (98.84%)
+
+High Accuracy ≠ Robustness!
+Box 4 (Blue):
+
+text
+
+🔑 FINDING 4: Tiny Perturbation = Big Damage
+ε = 0.03 (completely imperceptible)
+Causes 86%+ accuracy drop on CIFAR-10!
+
+Human eyes: See NO difference
+AI model: Completely confused!
+Box 5 (Purple):
+
+text
+
+🔑 FINDING 5: DeepFool Efficiency
+Achieves highest ASR with:
+• Only ~8 average iterations
+• Minimal L2 perturbation = 2.52
+• Most efficient attack method
+IMAGES TO INSERT:
+
+text
+
+→ Insert: domain_vulnerability_ranking.png
+   (From: results/cross_domain/domain_vulnerability_ranking.png)
+
+→ Insert: attack_method_comparison.png
+   (From: results/cross_domain/attack_method_comparison.png)
+SLIDE 14: CONCLUSION & FUTURE WORK
+TITLE:
+
+text
+
+Conclusion & Future Work
+LEFT SIDE:
+
+text
+
+✅ What We Achieved (Semester 6):
+
+Technical Deliverables:
+• 3 Baseline models trained
+  (Accuracy: 89-99%)
+• 3 Attack algorithms implemented
+  (FGSM, PGD, DeepFool)
+• 9 Experiments completed
+  (3 models × 3 attacks)
+• Cross-domain analysis performed
+• Interactive dashboard built
+
+Key Result:
+ALL models are critically vulnerable!
+Maximum ASR achieved: 98.84%
+RIGHT SIDE:
+
+text
+
+🚀 Future Work (Semester 7):
+
+Defense Mechanisms:
+
+1. Adversarial Training
+   • Train on clean + adversarial images
+   • Most effective defense method
+
+2. Input Preprocessing
+   • JPEG compression
+   • Bit-depth reduction
+   • Gaussian smoothing
+
+3. Feature Squeezing
+   • Detect adversarial examples
+   • Reduce attack surface
+
+Goal: Build Complete
+Attack + Defense Framework!
+BOTTOM BOX (Green):
+
+text
+
+"This work demonstrates that current AI systems are NOT ready for deployment
+in safety-critical applications without adversarial defenses."
+SLIDE 15: THANK YOU
+TITLE (Large, centered):
+
+text
+
+Thank You!
+CENTER QUOTE:
+
+text
+
+"In Semester 6, we demonstrated that deep learning models
+are critically vulnerable to adversarial attacks across
+three safety-critical domains using FGSM, PGD, and DeepFool."
+RESULTS SUMMARY BOX:
+
+text
+
+Quick Summary:
+✅ 3 Models Trained    ✅ 3 Attacks Implemented
+✅ 9 Experiments Done  ✅ Max ASR: 98.84%
+✅ Dashboard Built     ✅ Cross-Domain Analysis

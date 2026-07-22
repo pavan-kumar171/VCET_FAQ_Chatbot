@@ -1,0 +1,72 @@
+# Strings
+
+**Definition:** A String in Java is an object that represents a sequence of characters (backed by a `char` array) and is treated as a reference data type.
+
+### Characteristics
+
+* **Immutable:** Once a String object is created, its value cannot be changed; any modification creates a completely new String object.
+* **String Pool:** Java optimizes memory by storing string literals in a special memory region called the String Constant Pool to allow sharing of identical strings.
+
+---
+
+### Key String Methods
+
+* **`length()`**: Returns the total number of characters present in the string.
+* **`charAt(int index)`**: Fetches the specific character located at the given index position (starting from 0).
+* **`substring(int beginIndex, int endIndex)`**: Extracts a smaller portion of the string starting from `beginIndex` up to, but not including, `endIndex`.
+* **`trim()`**: Removes all leading and trailing whitespaces from the string while leaving spaces between words intact.
+* **`contains(CharSequence s)`**: Checks whether the string contains the exact sequence of specified characters, returning `true` or `false`.
+* **`concat(String str)`**: Appends the specified string to the end of the existing string.
+* **`toUpperCase()` / `toLowerCase()**`: Converts all characters of the string entirely into capital letters or small letters, respectively.
+
+
+Here is the memory breakdown of how strings are created using both methods, which is a very common topic for exams and interviews.
+
+---
+
+### 1. Using String Literal
+
+When you create a string using double quotes, the JVM uses an optimization called the **String Constant Pool (SCP)**.
+
+```java
+String s1 = "Java";
+String s2 = "Java"; // Points to the same instance as s1
+
+```
+
+* **Memory behavior:** * The JVM checks the String Constant Pool for `"Java"`.
+* If it exists, `s2` simply points to the existing object. No new memory is allocated.
+* If it doesn’t exist, a new object is created inside the SCP.
+
+
+
+---
+
+### 2. Using `new` Keyword
+
+When you use the `new` operator, you explicitly tell Java to bypass the pool optimization for the primary reference.
+
+```java
+String s3 = new String("Java");
+
+```
+
+* **Memory behavior:** * This creates **two objects** if `"Java"` isn't already in the pool: one in the standard **Heap Memory** (which `s3` points to) and one in the **String Constant Pool** for future literal references.
+* If `"Java"` is already in the pool, it only creates one new object in the standard Heap Memory.
+
+
+
+---
+
+### Key Difference for Notes
+
+* **Literals** share references if the text is identical (saves memory).
+* **`new` keyword** always forces the creation of a brand-new object in heap memory, even if the exact same text already exists.
+
+
+ASSIGNMENT 
+write the diff btwn stringbuffer and string builder
+Feature,StringBuffer,StringBuilder
+Speed,🐢 Slower,⚡ Faster
+Thread Safety,🛡️ Safe (Synchronized),❌ Not Safe (Not Synchronized)
+When to use,Only when multiple threads are updating the string at the same time.,"In all normal, everyday programs (Default choice)."

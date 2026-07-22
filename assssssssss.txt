@@ -1,0 +1,18 @@
+prg to find the largest digit in a given number 
+prg to find the smallest digit 
+prg to find the 2nd largest 
+prg to find the 2nd smallest
+prg to count no of even digits in a give number
+prg                 odd digits
+prg to find the sum of even digits present in a no
+prg to find             odd digits                
+prg to arrange the digits in ascending order // with trace 
+prg to 				descending order
+prg to count the no of prime digits present in a number 
+prg to check whether all the digits in a given no are same or diff 
+
+
+
+11/07
+prg to print duplicates in a string
+prg to find the 2nd most frequent character occurring in a given string 
